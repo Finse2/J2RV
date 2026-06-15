@@ -1,0 +1,5 @@
+int x = 27;
+print(x);
+if (x > 0) print(x);
+elif (x == 0) print(0);
+else print(-1);
